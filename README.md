@@ -28,4 +28,4 @@ problems into reliable software.
 - Website: [theawesomenayak.github.io](https://theawesomenayak.github.io/)
 - GitHub: [@theawesomenayak](https://github.com/theawesomenayak)
 - X: [@theawesomenayak](https://twitter.com/theawesomenayak)
-- LinkedIn: <!-- add your profile URL -->
+- LinkedIn: [in/theawesomenayak](https://www.linkedin.com/in/theawesomenayak/)
